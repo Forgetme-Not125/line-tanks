@@ -1,0 +1,2379 @@
+{
+ "image": "atlas.png",
+ "size": [
+  2048,
+  1042
+ ],
+ "frames": {
+  "fog/vision_gradient": {
+   "x": 0,
+   "y": 0,
+   "w": 256,
+   "h": 256
+  },
+  "fx/fx_radar_0": {
+   "x": 258,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_1": {
+   "x": 460,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_2": {
+   "x": 662,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_3": {
+   "x": 864,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_4": {
+   "x": 1066,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_5": {
+   "x": 1268,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_6": {
+   "x": 1470,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fx/fx_radar_7": {
+   "x": 1672,
+   "y": 0,
+   "w": 200,
+   "h": 200
+  },
+  "fog/fog_noise": {
+   "x": 1874,
+   "y": 0,
+   "w": 128,
+   "h": 128
+  },
+  "fx/fx_explosion_big_0": {
+   "x": 0,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_1": {
+   "x": 98,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_2": {
+   "x": 196,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_3": {
+   "x": 294,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_4": {
+   "x": 392,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_5": {
+   "x": 490,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_6": {
+   "x": 588,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_7": {
+   "x": 686,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_8": {
+   "x": 784,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_explosion_big_9": {
+   "x": 882,
+   "y": 258,
+   "w": 96,
+   "h": 96
+  },
+  "fx/fx_shield_red_0": {
+   "x": 980,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_1": {
+   "x": 1066,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_2": {
+   "x": 1152,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_3": {
+   "x": 1238,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_4": {
+   "x": 1324,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_5": {
+   "x": 1410,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_6": {
+   "x": 1496,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_red_7": {
+   "x": 1582,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_0": {
+   "x": 1668,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_1": {
+   "x": 1754,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_2": {
+   "x": 1840,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_3": {
+   "x": 1926,
+   "y": 258,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_4": {
+   "x": 0,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_5": {
+   "x": 86,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_6": {
+   "x": 172,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_blue_7": {
+   "x": 258,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_0": {
+   "x": 344,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_1": {
+   "x": 430,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_2": {
+   "x": 516,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_3": {
+   "x": 602,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_4": {
+   "x": 688,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_5": {
+   "x": 774,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_6": {
+   "x": 860,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_yellow_7": {
+   "x": 946,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_0": {
+   "x": 1032,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_1": {
+   "x": 1118,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_2": {
+   "x": 1204,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_3": {
+   "x": 1290,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_4": {
+   "x": 1376,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_5": {
+   "x": 1462,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_6": {
+   "x": 1548,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "fx/fx_shield_green_7": {
+   "x": 1634,
+   "y": 356,
+   "w": 84,
+   "h": 84
+  },
+  "tanks/tank_body_red_d0_f0": {
+   "x": 1720,
+   "y": 356,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d0_f1": {
+   "x": 1795,
+   "y": 356,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d1_f0": {
+   "x": 1870,
+   "y": 356,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d1_f1": {
+   "x": 1945,
+   "y": 356,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d2_f0": {
+   "x": 0,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d2_f1": {
+   "x": 75,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d3_f0": {
+   "x": 150,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d3_f1": {
+   "x": 225,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d4_f0": {
+   "x": 300,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d4_f1": {
+   "x": 375,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d5_f0": {
+   "x": 450,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d5_f1": {
+   "x": 525,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d6_f0": {
+   "x": 600,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d6_f1": {
+   "x": 675,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d7_f0": {
+   "x": 750,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_red_d7_f1": {
+   "x": 825,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d0": {
+   "x": 900,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d1": {
+   "x": 975,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d2": {
+   "x": 1050,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d3": {
+   "x": 1125,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d4": {
+   "x": 1200,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d5": {
+   "x": 1275,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d6": {
+   "x": 1350,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_red_d7": {
+   "x": 1425,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_wreck_red": {
+   "x": 1500,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_0": {
+   "x": 1575,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_1": {
+   "x": 1650,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_2": {
+   "x": 1725,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_3": {
+   "x": 1800,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_4": {
+   "x": 1875,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_5": {
+   "x": 1950,
+   "y": 442,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_6": {
+   "x": 0,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_red_7": {
+   "x": 75,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d0_f0": {
+   "x": 150,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d0_f1": {
+   "x": 225,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d1_f0": {
+   "x": 300,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d1_f1": {
+   "x": 375,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d2_f0": {
+   "x": 450,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d2_f1": {
+   "x": 525,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d3_f0": {
+   "x": 600,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d3_f1": {
+   "x": 675,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d4_f0": {
+   "x": 750,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d4_f1": {
+   "x": 825,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d5_f0": {
+   "x": 900,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d5_f1": {
+   "x": 975,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d6_f0": {
+   "x": 1050,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d6_f1": {
+   "x": 1125,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d7_f0": {
+   "x": 1200,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_blue_d7_f1": {
+   "x": 1275,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d0": {
+   "x": 1350,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d1": {
+   "x": 1425,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d2": {
+   "x": 1500,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d3": {
+   "x": 1575,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d4": {
+   "x": 1650,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d5": {
+   "x": 1725,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d6": {
+   "x": 1800,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_blue_d7": {
+   "x": 1875,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_wreck_blue": {
+   "x": 1950,
+   "y": 517,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_0": {
+   "x": 0,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_1": {
+   "x": 75,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_2": {
+   "x": 150,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_3": {
+   "x": 225,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_4": {
+   "x": 300,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_5": {
+   "x": 375,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_6": {
+   "x": 450,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_blue_7": {
+   "x": 525,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d0_f0": {
+   "x": 600,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d0_f1": {
+   "x": 675,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d1_f0": {
+   "x": 750,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d1_f1": {
+   "x": 825,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d2_f0": {
+   "x": 900,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d2_f1": {
+   "x": 975,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d3_f0": {
+   "x": 1050,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d3_f1": {
+   "x": 1125,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d4_f0": {
+   "x": 1200,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d4_f1": {
+   "x": 1275,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d5_f0": {
+   "x": 1350,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d5_f1": {
+   "x": 1425,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d6_f0": {
+   "x": 1500,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d6_f1": {
+   "x": 1575,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d7_f0": {
+   "x": 1650,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_yellow_d7_f1": {
+   "x": 1725,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d0": {
+   "x": 1800,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d1": {
+   "x": 1875,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d2": {
+   "x": 1950,
+   "y": 592,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d3": {
+   "x": 0,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d4": {
+   "x": 75,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d5": {
+   "x": 150,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d6": {
+   "x": 225,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_yellow_d7": {
+   "x": 300,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_wreck_yellow": {
+   "x": 375,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_0": {
+   "x": 450,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_1": {
+   "x": 525,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_2": {
+   "x": 600,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_3": {
+   "x": 675,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_4": {
+   "x": 750,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_5": {
+   "x": 825,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_6": {
+   "x": 900,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_yellow_7": {
+   "x": 975,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d0_f0": {
+   "x": 1050,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d0_f1": {
+   "x": 1125,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d1_f0": {
+   "x": 1200,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d1_f1": {
+   "x": 1275,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d2_f0": {
+   "x": 1350,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d2_f1": {
+   "x": 1425,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d3_f0": {
+   "x": 1500,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d3_f1": {
+   "x": 1575,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d4_f0": {
+   "x": 1650,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d4_f1": {
+   "x": 1725,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d5_f0": {
+   "x": 1800,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d5_f1": {
+   "x": 1875,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d6_f0": {
+   "x": 1950,
+   "y": 667,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d6_f1": {
+   "x": 0,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d7_f0": {
+   "x": 75,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_body_green_d7_f1": {
+   "x": 150,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d0": {
+   "x": 225,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d1": {
+   "x": 300,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d2": {
+   "x": 375,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d3": {
+   "x": 450,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d4": {
+   "x": 525,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d5": {
+   "x": 600,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d6": {
+   "x": 675,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_turret_green_d7": {
+   "x": 750,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/tank_wreck_green": {
+   "x": 825,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_0": {
+   "x": 900,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_1": {
+   "x": 975,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_2": {
+   "x": 1050,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_3": {
+   "x": 1125,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_4": {
+   "x": 1200,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_5": {
+   "x": 1275,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_6": {
+   "x": 1350,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "tanks/fx_spawn_green_7": {
+   "x": 1425,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_red_0": {
+   "x": 1500,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_red_1": {
+   "x": 1575,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_red_2": {
+   "x": 1650,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_red_0": {
+   "x": 1725,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_red_1": {
+   "x": 1800,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_red_2": {
+   "x": 1875,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_red_3": {
+   "x": 1950,
+   "y": 742,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_blue_0": {
+   "x": 0,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_blue_1": {
+   "x": 75,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_blue_2": {
+   "x": 150,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_blue_0": {
+   "x": 225,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_blue_1": {
+   "x": 300,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_blue_2": {
+   "x": 375,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_blue_3": {
+   "x": 450,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_yellow_0": {
+   "x": 525,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_yellow_1": {
+   "x": 600,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_yellow_2": {
+   "x": 675,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_yellow_0": {
+   "x": 750,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_yellow_1": {
+   "x": 825,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_yellow_2": {
+   "x": 900,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_yellow_3": {
+   "x": 975,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_green_0": {
+   "x": 1050,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_green_1": {
+   "x": 1125,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_dash_green_2": {
+   "x": 1200,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_green_0": {
+   "x": 1275,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_green_1": {
+   "x": 1350,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_green_2": {
+   "x": 1425,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_decoy_green_3": {
+   "x": 1500,
+   "y": 817,
+   "w": 73,
+   "h": 73
+  },
+  "fx/fx_explosion_mid_0": {
+   "x": 1575,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_1": {
+   "x": 1641,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_2": {
+   "x": 1707,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_3": {
+   "x": 1773,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_4": {
+   "x": 1839,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_5": {
+   "x": 1905,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_6": {
+   "x": 1971,
+   "y": 817,
+   "w": 64,
+   "h": 64
+  },
+  "fx/fx_explosion_mid_7": {
+   "x": 0,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_dash": {
+   "x": 66,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_shield": {
+   "x": 132,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_camera": {
+   "x": 198,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_wall": {
+   "x": 264,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_ricochet": {
+   "x": 330,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_radar": {
+   "x": 396,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_smoke": {
+   "x": 462,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_decoy": {
+   "x": 528,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_emp": {
+   "x": 594,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/icon_pierce": {
+   "x": 660,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/ui_cd_overlay": {
+   "x": 726,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "ui/ui_ready_glow": {
+   "x": 792,
+   "y": 892,
+   "w": 64,
+   "h": 64
+  },
+  "tiles/grass_tall_0": {
+   "x": 858,
+   "y": 892,
+   "w": 32,
+   "h": 48
+  },
+  "tiles/grass_tall_1": {
+   "x": 892,
+   "y": 892,
+   "w": 32,
+   "h": 48
+  },
+  "fx/fx_smoke_0": {
+   "x": 926,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_1": {
+   "x": 976,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_2": {
+   "x": 1026,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_3": {
+   "x": 1076,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_4": {
+   "x": 1126,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_5": {
+   "x": 1176,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_6": {
+   "x": 1226,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "fx/fx_smoke_7": {
+   "x": 1276,
+   "y": 892,
+   "w": 48,
+   "h": 48
+  },
+  "tiles/floor_a_0": {
+   "x": 1326,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_a_1": {
+   "x": 1360,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_a_2": {
+   "x": 1394,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_b_0": {
+   "x": 1428,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_b_1": {
+   "x": 1462,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_b_2": {
+   "x": 1496,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_c_0": {
+   "x": 1530,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_c_1": {
+   "x": 1564,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_c_2": {
+   "x": 1598,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_d_0": {
+   "x": 1632,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_d_1": {
+   "x": 1666,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_d_2": {
+   "x": 1700,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_e_0": {
+   "x": 1734,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_e_1": {
+   "x": 1768,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_e_2": {
+   "x": 1802,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_f_0": {
+   "x": 1836,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_f_1": {
+   "x": 1870,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/floor_f_2": {
+   "x": 1904,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_0": {
+   "x": 1938,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_0_b": {
+   "x": 1972,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_1": {
+   "x": 2006,
+   "y": 892,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_1_b": {
+   "x": 0,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_2": {
+   "x": 34,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_2_b": {
+   "x": 68,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_top_0": {
+   "x": 102,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_brick_top_1": {
+   "x": 136,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_metal_0": {
+   "x": 170,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_metal_1": {
+   "x": 204,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_red_0": {
+   "x": 238,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_red_1": {
+   "x": 272,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_blue_0": {
+   "x": 306,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_blue_1": {
+   "x": 340,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_yellow_0": {
+   "x": 374,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_yellow_1": {
+   "x": 408,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_green_0": {
+   "x": 442,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/wall_player_green_1": {
+   "x": 476,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/grass_00": {
+   "x": 510,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/grass_01": {
+   "x": 544,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/grass_02": {
+   "x": 578,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/grass_03": {
+   "x": 612,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/grass_04": {
+   "x": 646,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/grass_05": {
+   "x": 680,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/water_0": {
+   "x": 714,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/pit_0": {
+   "x": 748,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/border_0": {
+   "x": 782,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/flag_red": {
+   "x": 816,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/flag_blue": {
+   "x": 850,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/control_neutral": {
+   "x": 884,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/control_blue": {
+   "x": 918,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/control_red": {
+   "x": 952,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_00": {
+   "x": 986,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_01": {
+   "x": 1020,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_02": {
+   "x": 1054,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_03": {
+   "x": 1088,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_04": {
+   "x": 1122,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_05": {
+   "x": 1156,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_06": {
+   "x": 1190,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_vine_07": {
+   "x": 1224,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_moss_00": {
+   "x": 1258,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_crack_00": {
+   "x": 1292,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_moss_01": {
+   "x": 1326,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_crack_01": {
+   "x": 1360,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_moss_02": {
+   "x": 1394,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "tiles/deco_crack_02": {
+   "x": 1428,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_muzzle_0": {
+   "x": 1462,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_muzzle_1": {
+   "x": 1496,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_muzzle_2": {
+   "x": 1530,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_explosion_small_0": {
+   "x": 1564,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_explosion_small_1": {
+   "x": 1598,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_explosion_small_2": {
+   "x": 1632,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_explosion_small_3": {
+   "x": 1666,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_explosion_small_4": {
+   "x": 1700,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_explosion_small_5": {
+   "x": 1734,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_red_0": {
+   "x": 1768,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_red_0": {
+   "x": 1802,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_red_1": {
+   "x": 1836,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_red_1": {
+   "x": 1870,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_red_2": {
+   "x": 1904,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_red_2": {
+   "x": 1938,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_red_3": {
+   "x": 1972,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_red_3": {
+   "x": 2006,
+   "y": 958,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_red_4": {
+   "x": 0,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_red_4": {
+   "x": 34,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_blue_0": {
+   "x": 68,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_blue_0": {
+   "x": 102,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_blue_1": {
+   "x": 136,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_blue_1": {
+   "x": 170,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_blue_2": {
+   "x": 204,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_blue_2": {
+   "x": 238,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_blue_3": {
+   "x": 272,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_blue_3": {
+   "x": 306,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_blue_4": {
+   "x": 340,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_blue_4": {
+   "x": 374,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_yellow_0": {
+   "x": 408,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_yellow_0": {
+   "x": 442,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_yellow_1": {
+   "x": 476,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_yellow_1": {
+   "x": 510,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_yellow_2": {
+   "x": 544,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_yellow_2": {
+   "x": 578,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_yellow_3": {
+   "x": 612,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_yellow_3": {
+   "x": 646,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_yellow_4": {
+   "x": 680,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_yellow_4": {
+   "x": 714,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_green_0": {
+   "x": 748,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_green_0": {
+   "x": 782,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_green_1": {
+   "x": 816,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_green_1": {
+   "x": 850,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_green_2": {
+   "x": 884,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_green_2": {
+   "x": 918,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_green_3": {
+   "x": 952,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_green_3": {
+   "x": 986,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallrise_green_4": {
+   "x": 1020,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_wallbreak_green_4": {
+   "x": 1054,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_deploy_0": {
+   "x": 1088,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_deploy_1": {
+   "x": 1122,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_deploy_2": {
+   "x": 1156,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_deploy_3": {
+   "x": 1190,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_idle_0": {
+   "x": 1224,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_dead_0": {
+   "x": 1258,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_idle_1": {
+   "x": 1292,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fx/fx_camera_dead_1": {
+   "x": 1326,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_crosshair": {
+   "x": 1360,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_crosshair_hit": {
+   "x": 1394,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_arrow_0": {
+   "x": 1428,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_arrow_1": {
+   "x": 1462,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_arrow_2": {
+   "x": 1496,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_arrow_3": {
+   "x": 1530,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_ping_attack": {
+   "x": 1564,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_ping_defend": {
+   "x": 1598,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_ping_enemy": {
+   "x": 1632,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_ping_here": {
+   "x": 1666,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fog/fog_black": {
+   "x": 1700,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "fog/fog_memory": {
+   "x": 1734,
+   "y": 992,
+   "w": 32,
+   "h": 32
+  },
+  "ui/ui_keycap": {
+   "x": 1768,
+   "y": 992,
+   "w": 28,
+   "h": 28
+  },
+  "ui/ui_panel": {
+   "x": 1798,
+   "y": 992,
+   "w": 24,
+   "h": 24
+  },
+  "ui/ui_panel_light": {
+   "x": 1824,
+   "y": 992,
+   "w": 24,
+   "h": 24
+  },
+  "projectiles/shell_normal_0": {
+   "x": 1850,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_normal_1": {
+   "x": 1868,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_normal_2": {
+   "x": 1886,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_ricochet_0": {
+   "x": 1904,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_ricochet_1": {
+   "x": 1922,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_ricochet_2": {
+   "x": 1940,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_ap_0": {
+   "x": 1958,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_ap_1": {
+   "x": 1976,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "projectiles/shell_ap_2": {
+   "x": 1994,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "fx/fx_impact_0": {
+   "x": 2012,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "fx/fx_impact_1": {
+   "x": 2030,
+   "y": 992,
+   "w": 16,
+   "h": 16
+  },
+  "fx/fx_impact_2": {
+   "x": 0,
+   "y": 1026,
+   "w": 16,
+   "h": 16
+  },
+  "fx/fx_impact_3": {
+   "x": 18,
+   "y": 1026,
+   "w": 16,
+   "h": 16
+  },
+  "ui/ui_bar_bg": {
+   "x": 36,
+   "y": 1026,
+   "w": 16,
+   "h": 16
+  },
+  "ui/ui_bar_hp": {
+   "x": 54,
+   "y": 1026,
+   "w": 16,
+   "h": 16
+  },
+  "ui/ui_bar_mp": {
+   "x": 72,
+   "y": 1026,
+   "w": 16,
+   "h": 16
+  },
+  "ui/ui_bar_gloss": {
+   "x": 90,
+   "y": 1026,
+   "w": 16,
+   "h": 16
+  }
+ }
+}

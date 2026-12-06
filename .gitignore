@@ -1,0 +1,15 @@
+# Local builds, IDE settings and trial packages.
+/build/
+/.qtcreator/
+*.pro.user*
+/LineTanks.zip
+
+# Keep course paperwork and extra presentation files local.
+*.docx
+/docs/*
+!/docs/shot_final.png
+
+# The game loads the packed atlas. Keep raw frames and previews local.
+/assets/png/
+/assets/preview/
+/assets/music/die-for-you.mp3
